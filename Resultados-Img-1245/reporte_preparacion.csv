@@ -1,0 +1,11 @@
+Categoría,Archivo original,Lectura,Ancho original,Alto original,Ancho preparado,Alto preparado,Valor mínimo norm.,Valor máximo norm.,Evaluación
+Bomberos,Bombero1.jpg,OK,547,365,224,224,0.0,1.0,APROBADA
+Bomberos,Bombero2.jpg,OK,424,724,224,224,0.0,1.0,APROBADA
+Bomberos,Bombero3.jpg,OK,678,452,224,224,0.0,1.0,APROBADA
+Bomberos,Bombero4.jpg,OK,678,452,224,224,0.0,1.0,APROBADA
+Bomberos,Bombero5.jpg,OK,194,259,224,224,0.0,1.0,APROBADA
+Policias,Policia1.jpg,OK,335,597,224,224,0.0,1.0,APROBADA
+Policias,Policia2.jpg,OK,365,547,224,224,0.0,1.0,APROBADA
+Policias,Policia3.jpg,OK,678,452,224,224,0.0,0.996,APROBADA
+Policias,Policia4.jpg,OK,738,414,224,224,0.0,1.0,APROBADA
+Policias,Policia5.jpg,OK,678,452,224,224,0.0,1.0,APROBADA
